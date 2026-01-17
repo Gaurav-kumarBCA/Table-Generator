@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.mainContainer{
+    height: 100vh;
+    width: 100vw;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-image: url("file_000000007b3c71fabb360015eca3fc13.png");
+    background-size:cover;
+    background-repeat: no-repeat;
+}
+.questionBox{
+    height: 300px;
+    width: 400px;
+    /* border: 2px solid red; */
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+
+}
+.questionBox h1{
+    margin-left: 20px;
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.questionBox button{
+    background-color: blue;
+    height: 30px;
+    width: 250px;
+    color: white;
+    outline: none;
+    border: 2px solid black;
+    margin-top: 50px;
+    margin-left: 70px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.combodiv{
+    height: 110px;
+    width: 360px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    margin-left: 17px;
+    margin-top: 20px;
+    /* border: 2px solid red    ; */
+}
+
+.combodiv h3{
+    margin-left: 20px;
+}
+.combodiv input{
+    margin-top: 10px;
+    height: 50px;
+    width: 300px;
+    margin-left: 20px;
+    outline: none;
+    background: none;
+    border: 2px solid black;
+    font-size: 28px;
+    text-align: center;
+}
+.answerBox{
+    height: 500px;
+    width: 500px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    /* border: 2px solid red; */
+}
+.tablehader{
+    display: flex;
+}
+.hi{
+    width: 40px;
+    height: 40px;
+    margin-left: 20px;
+}
+
+.tableshow{
+    height: 400px;
+    width: 400px;
+    margin-top: 20px;
+    margin-left: 40px;
+}
+.maintableheader{
+    height: 50px;
+    background-color: aqua;
+}
+table{
+    border-collapse: collapse;
+    width: 398px;
+}
+table,th,td{
+    box-shadow: rgb(137, 145, 153) 0px 20px 30px -10px;
+}
+th,td{
+    height: 36px;
+    text-align: center;
+}
+@media(max-width:480px){
+    .mainContainer{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .questionBox{
+        width: 350px;
+        height: 250px;
+    }
+    .questionBox button{
+        margin-top: 25px;
+        font-size: 16px;
+        margin-left: 20px;
+    }
+    .combodiv{
+        margin-left: 8px;
+        width: 330px;
+        margin-top: 13px;
+    }
+    .tablehader h1{
+        margin-left: 10px;
+    }
+    .answerBox{
+        width: 400px;
+        margin-top: 10px;
+        margin-left: 40px;
+    }
+    .tableshow{
+        margin: 0px;
+    }
+    table{
+        width: 350px;
+    }
+    .hi{
+        margin-left: 6px;
+    }
+    .tablehader h1{
+        font-size: 18px;
+        color: red;
+    }
+}

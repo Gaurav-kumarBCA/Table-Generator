@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Generator</title>
+    <link rel="stylesheet" href="table.css">
+</head>
+<body>
+    <div class="mainContainer">
+        <div class="questionBox">
+            <h1>Table Generator</h1>
+            <div class="combodiv">
+                <h3>Enter a number to generator its table</h3>
+                <input id="inputNumber" type="text">
+            </div>
+            <button onclick="generateTable()">Generate Table</button>
+        </div>
+        <div class="answerBox">
+            <div class="tablehader">
+                <h1>Generated Table for </h1>
+                <div class="hi">
+                    <h1 class="showNo" id="showNo"></h1>
+                </div>
+            </div>
+            <div class="tableshow">
+                <table>
+                    <tr>
+                        <th>Number</th>
+                        <th>Multiplication</th>
+                        <th>result</th>
+                    </tr>
+                    <tr>
+                        <th>1</th>
+                        <th>1x <span class="mulNo"></span></th>
+                        <th class="result"></th>
+                    </tr>
+                    <tr>
+                        <th>2</th>
+                        <th>2x <span class="mulNo"></span> </th>
+                        <th class="result"></th>
+                    </tr>
+                    <tr>
+                        <th>3</th>
+                        <th>3x <span class="mulNo"></span></th>
+                        <th class="result"></th>
+                    </tr>
+                    <tr>
+                        <th>4</th>
+                        <th>4x <span class="mulNo"></span></th>
+                        <th class="result"></th>
+                    </tr>
+                    <tr>
+                        <th>5</th>
+                        <th>5x <span class="mulNo"></span></th>
+                        <th class="result"></th>
+                    </tr>
+                    <tr>
+                        <th>6</th>
+                        <th>6x <span class="mulNo"></span></th>
+                        <th class="result"></th>
+                    </tr>
+                    <tr>
+                        <th>7</th>
+                        <th>7x <span class="mulNo"></span></th>
+                        <th class="result"></th>
+                    </tr>
+                    <tr>
+                        <th>8</th>
+                        <th>8x <span class="mulNo"></span></th>
+                        <th class="result"></th>
+                    </tr>
+                    <tr>
+                        <th>9</th>
+                        <th>9x <span class="mulNo"></span></th>
+                        <th class="result"></th>
+                    </tr>
+                    <tr>
+                        <th>10</th>
+                        <th>10x <span class="mulNo"></span></th>
+                        <th class="result"></th>
+                    </tr>
+
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="table.js"></script>
+</html>
